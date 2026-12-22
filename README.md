@@ -1,85 +1,35 @@
-About me ◽️ 🎬 Udemy Instructor ◽️ 👨🏻‍💻 Front-End Engineer (10+ years) ◽️ 🎯 Mentor for Developers
-
 # Cargoway Shipment Assistant
 
-This repository contains the Source Code for the Cargoway Shipment Assistant from the course "Forward Deployed Engineer Bootcamp: Ship AI for Real Clients". It is a FastAPI support assistant for Cargoway Logistics, a made-up client: customers sign in with a code from an email, ask where their shipment is, and get answers from the client's ERP. The first commit is the starting point; each next commit is one lesson of the course.
+A support assistant for Cargoway Logistics, a fictional parcel and freight client. Customers sign in with a code sent by email, ask where a shipment is, and get answers grounded in the client's ERP and policy documents.
 
-<!-- COURSES:START -->
-## My Educational Courses
+I'm building this as my Forward Deployed Engineer practice project. The starting materials and problem framing come from [Dmytro Vasyliev](https://www.dvasyliev.com/)'s Udemy course [Forward Deployed Engineer Bootcamp: Ship AI for Real Clients](https://www.udemy.com/course/forward-deployed-engineer-bootcamp-ship-ai-for-real-clients/). The code in this repo is my own work as I take the pilot from discovery to a running assistant.
 
-I teach developers what I use in production: practical, project-based courses on AI coding tools, Agentic AI, Vibe Coding and modern full-stack technologies. Every course builds on projects I ship and workflows I test first. Students learn what holds up in real work, from new framework releases to AI coding tools.
+## What it covers
 
-👨‍🎓 Taught **235,000+ students** across Udemy and Coursera, with a **4.4+ average rating**.<br/>
-📚 Created **25+ courses** across AI coding, frontend, full-stack and modern developer tools.
+- **Shipment status** — look up a customer's own shipments in the legacy ERP
+- **Policy questions** — answer from Cargoway's delivery documents, with the source named
+- **Late-delivery refunds** — draft a refund for staff approval; the assistant never moves money on its own
+- **Human hand-off** — pass hard or unhappy conversations to a person with a short summary
 
-#### AI Coding Courses
+Client constraints I work with: the ERP has no API, the help desk is rate-limited, carrier data arrives as a nightly CSV, and every refund still needs a staff member.
 
-<p>
-  <a href="https://go.dvasyliev.com/harness-engineering"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/harness-engineering.png" width="150" alt="Claude Code Harness Engineering: Make AI Agents Reliable" title="Make AI agents check their own work"/></a>
-  <a href="https://go.dvasyliev.com/evaluating-ai-code"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/evaluating-ai-code.png" width="150" alt="AI Code Review: Evaluate Python Code with Confidence" title="Review AI-written Python code"/></a>
-  <a href="https://go.dvasyliev.com/cca-f"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/cca-f.png" width="150" alt="Claude Certified Architect CCAR-F Exam Prep: Real AI Project" title="Exam prep with a real project"/></a>
-  <a href="https://go.dvasyliev.com/openclaw"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/openclaw.png" width="150" alt="OpenClaw for Developers: AI Coding Crash Course" title="Your own AI agent on a VPS"/></a>
-  <a href="https://go.dvasyliev.com/claude-code"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/claude-code.png" width="150" alt="Claude Code Crash Course: AI Coding for Developers" title="AI agent for features, fixes and tests"/></a>
-  <a href="https://go.dvasyliev.com/v0"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/v0.png" width="150" alt="Vibe Coding for Developers: v0 AI, Supabase, Vercel Deploy" title="Vibe coding with v0 and Supabase"/></a>
-  <a href="https://go.dvasyliev.com/gh300"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/gh300.png" width="150" alt="GH-300: Github Copilot – Complete Exam Preparation Guide" title="Complete GH-300 exam preparation"/></a>
-  <a href="https://go.dvasyliev.com/lovable"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/lovable.png" width="150" alt="Lovable AI: Complete Guide for Vibe Coding" title="Launch AI-powered apps with Lovable"/></a>
-  <a href="https://go.dvasyliev.com/cursor"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/cursor.png" width="150" alt="Cursor AI for Beginners: AI Coding Crash Course" title="Cursor AI for vibe coding"/></a>
-  <a href="https://go.dvasyliev.com/copilot"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/copilot.png" width="150" alt="GitHub Copilot for Beginners: AI Coding Crash Course" title="Step-by-step Copilot for developers"/></a>
-</p>
+## Current status
 
-#### Web Development Courses
+The repo starts with the client materials: discovery notes, ERP schema, mock systems, policies, chat UI, and eval fixtures. The FastAPI app lives in `app/` and is filled in as the pilot is built.
 
-<p>
-  <a href="https://go.dvasyliev.com/nodejs"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/nodejs.png" width="150" alt="Node.js Crash Course: Build a REST API in a Weekend" title="REST API with Node.js in a weekend"/></a>
-  <a href="https://go.dvasyliev.com/nextjs"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/nextjs.png" width="150" alt="Next.js Crash Course: Build a Full-Stack App in a Weekend" title="Full-stack Next.js in a weekend"/></a>
-  <a href="https://go.dvasyliev.com/ai-chatbot"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/ai-chatbot.png" width="150" alt="React.js AI Chatbot built with ChatGPT, Gemini AI and DeepSeek" title="ChatGPT, Gemini and DeepSeek chatbot"/></a>
-  <a href="https://go.dvasyliev.com/react"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/react.png" width="150" alt="React Crash Course: From Zero to Hero" title="Build your first React app"/></a>
-</p>
+## Prerequisites
 
-[See more courses →](https://www.dvasyliev.com/courses)
-<!-- COURSES:END -->
+- Python 3.13
+- [uv](https://docs.astral.sh/uv/)
+- [Docker](https://www.docker.com/)
 
-# How to use Code Examples from Github
+## Local setup
 
-## Download the code source
+Install Python dependencies:
 
-### a) Download code source for final application
-
-1. Open repository main [page](https://github.com/dvasyliev/python-cargoway-shipment-assistant).
-
-2. Click on the green "Code" button to open a list and then click on the "Download ZIP" button to download a source code.
-
-<img width="472" alt="Screenshot 2024-06-25 at 17 34 44" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/5e67c693-39fd-4262-b0ff-7aa81f439642">
-
-### b) Download code sources for specific lesson
-
-1. Open [commits](https://github.com/dvasyliev/python-cargoway-shipment-assistant/commits/main/) page.
-
-2. Click on the "code" icon near the lesson you are interested.
-
-<img width="1319" alt="Screenshot 2024-06-25 at 17 48 06" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/53caf0fe-7d61-4c22-b10f-33b8f1cb5512">
-
-3. You will be redirected to the specific source code page for this lesson.
-
-4. Click on the green "Code" button to open a list and then click on the "Download ZIP" button to download a source code.
-
-<img width="472" alt="Screenshot 2024-06-25 at 17 34 44" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/5e67c693-39fd-4262-b0ff-7aa81f439642">
-
-## Open project in the VS code (code editor)
-
-Open the archive on your computer, open VS code (code editor) and cick "File" -> "Open Folder" -> Choose project folder => "Open".
-
-<img width="470" alt="Screenshot 2024-06-25 at 17 40 31" src="https://github.com/dvasyliev/react-crash-course/assets/24624324/ec7661e5-d8e7-409f-a935-5a55335553e9">
-
-## Start application
-
-You need [uv](https://docs.astral.sh/uv/) and [Docker](https://www.docker.com/).
-
-### 1. Install dependencies
-
-Run the `uv sync` command to install all the libraries needed to run the application.
-
-### 2. Run application
+```bash
+uv sync
+```
 
 Start the client's mock systems (ERP database, help desk, payments, carrier files, local mail):
 
@@ -87,22 +37,37 @@ Start the client's mock systems (ERP database, help desk, payments, carrier file
 docker compose up -d
 ```
 
-The application code is written in the lessons. Once the lesson «Stream Agent Answers Into a FastAPI Chat Page» is done, start it with:
+| Service | URL |
+|---|---|
+| ERP (Postgres) | `localhost:5434` |
+| Mocks | [http://localhost:8100](http://localhost:8100) |
+| Local mailbox | [http://localhost:8025](http://localhost:8025) |
+
+Once the FastAPI app is in place, start it with:
 
 ```bash
 uv run uvicorn app.main:app --port 8000
 ```
 
-From the lesson «Call Both Model Providers Through One Module» on, the application needs your API keys. Copy the example file, put your OpenAI and Anthropic API keys into the new file and never commit it:
+When the assistant needs model keys, copy the example env file, add your OpenAI and Anthropic keys, and never commit the real file:
 
 ```bash
 cp .env.example .env
-```
-
-Then start the application so that it reads your keys (use this command instead of the one above):
-
-```bash
 uv run --env-file .env uvicorn app.main:app --port 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in your browser. After the lesson «Sign Customers In With an Email Code» you sign in as `emily@example.com`; the sign-in code arrives in the local mailbox at [http://localhost:8025](http://localhost:8025).
+Open [http://localhost:8000](http://localhost:8000). After email sign-in is wired up, a demo customer is `emily@example.com`; the code arrives in the local mailbox.
+
+## Repo layout
+
+| Path | Purpose |
+|---|---|
+| `app/` | FastAPI application |
+| `docs/` | Discovery notes, roadmap, and handover templates |
+| `data/` | Policies, personas, conversations, and the assistant guide |
+| `erp/` | Legacy ERP schema and seed data |
+| `mocks/` | Help desk, payments, and carrier file mocks |
+| `static/`, `templates/` | Chat UI, approvals, and pilot dashboard |
+| `tests/` | Eval fixtures |
+| `langfuse/` | Optional local tracing stack |
+| `aws/`, `scripts/` | Deploy templates and cleanup helpers |
